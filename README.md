@@ -3,7 +3,7 @@
 **An End-to-End Data Analytics Project | Excel • Python • MySQL • Power BI**
 ## 📊 Power BI Dashboard Preview
 
-![Flipkart E-Commerce Dashboard](https://github.com/nikhil-khamgal/Flipkart-E-Commerce-Sales-Operations-Analytics/blob/main/Flipkart%20E-Commerce%20Sales%20%26%20Operations%20Analytics/Dashboard_Screenshot/Screenshot%202026-11-30%20213001.png?raw=true)
+![Flipkart E-Commerce Dashboard]([https://github.com/nikhil-khamgal/Flipkart-E-Commerce-Sales-Operations-Analytics/blob/main/Flipkart%20E-Commerce%20Sales%20%26%20Operations%20Analytics/Dashboard_Screenshot/Screenshot%202026-11-30%20213001.png?raw=true](https://github.com/nikhil-khamgal/Flipkart-E-Commerce-Sales-Operations-Analytics/blob/main/Flipkart%20E-Commerce%20Sales%20%26%20Operations%20Analytics/Dashboard_Screenshot/Screenshot%202026-11-30%20222221.png))
 
 ## Project Overview
 
